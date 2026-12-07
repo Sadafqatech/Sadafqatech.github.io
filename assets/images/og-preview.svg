@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="48" y="48" width="1104" height="8" rx="4" fill="#4F46E5"/>
+  <rect x="96" y="106" width="290" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <circle cx="122" cy="125" r="6" fill="#059669"/>
+  <text x="140" y="131" fill="#065F46" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">QA CONTROL CENTER · FINTECH</text>
+  <text x="96" y="218" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800">Садаф Рахмонкулова</text>
+  <text x="96" y="274" fill="#4F46E5" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Middle QA Engineer</text>
+  <text x="96" y="336" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="24">Банк «Эсхата» (3 года) · Web &amp; Mobile (iOS/Android) · Postman API · Логи · Jira</text>
+  <text x="96" y="376" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="24">База автоматизации: Java · Selenium WebDriver · TestNG · XPath / CSS</text>
+  <rect x="96" y="446" width="210" height="54" rx="12" fill="#059669"/>
+  <text x="130" y="480" fill="#FFFFFF" font-family="Consolas, monospace" font-size="20" font-weight="700">SMOKE: PASSED</text>
+  <rect x="326" y="446" width="215" height="54" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="358" y="480" fill="#3730A3" font-family="Consolas, monospace" font-size="20" font-weight="700">API · POSTMAN</text>
+  <rect x="561" y="446" width="215" height="54" rx="12" fill="#FFF1F2" stroke="#FECDD3"/>
+  <text x="593" y="480" fill="#BE123C" font-family="Consolas, monospace" font-size="20" font-weight="700">JIRA · LOGS</text>
+  <text x="96" y="544" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="20">rahmonqulovasadaf5@gmail.com  ·  linkedin.com/in/sadaf-rahmonqulova  ·  Бустон / Худжанд</text>
+</svg>

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("sr-color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+  <title>Садаф Рахмонкулова — Middle QA Engineer | QA Control Center</title>
+  <meta name="description" content="Интерактивное портфолио Садаф Рахмонкуловой — Middle QA Engineer (3 года в Банке Эсхата: Web, Mobile iOS/Android, Postman API, мобильные логи, Jira, Agile Scrum).">
+  <meta property="og:title" content="Садаф Рахмонкулова — Middle QA Engineer">
+  <meta property="og:description" content="Тестирование Web, iOS/Android, Postman API и мобильных логов в финтехе. Интерактивный инспектор QA-артефактов и резюме.">
+  <meta property="og:image" content="assets/images/og-preview.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Перейти к основному содержимому</a>
+
+  <div class="scroll-track" aria-hidden="true">
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="На главную секцию">
+        <span class="brand-mark" aria-hidden="true">QA</span>
+        <span class="brand-text">
+          <strong>Садаф Рахмонкулова</strong>
+          <small>Middle QA Engineer</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#experience">Опыт</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#artifacts">QA-лаборатория</a></li>
+          <li><a href="#certificates">Сертификаты</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Переключить цветовую тему">
+          <span class="theme-opt theme-opt--to-dark">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+            </svg>
+            <span class="theme-label">Тёмная</span>
+          </span>
+          <span class="theme-opt theme-opt--to-light">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="theme-label">Светлая</span>
+          </span>
+        </button>
+
+        <a href="assets/resume.pdf" class="btn btn-primary btn-sm" download="Резюме — Садаф Рахмонкулова (Middle QA Engineer).pdf">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+          </svg>
+          <span><span class="pdf-prefix">Резюме </span>PDF</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HERO / QA CONTROL CENTER -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Middle QA Engineer · 3 года в финтехе (ОАО «Банк Эсхата»)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Контроль качества<br>
+            <span class="accent-text">Web, Mobile &amp; API</span><br>
+            в банковских продуктах
+          </h1>
+
+          <p class="hero-lead">
+            Меня зовут <strong>Садаф Рахмонкулова</strong>. Тестирую веб-сервисы и мобильные приложения (Android &amp; iOS) продукта «Онлайн-кредит», проверяю REST API в Postman, диагностирую баги через мобильные логи и контролирую качество банковских релизов.
+          </p>
+
+          <div class="hero-metrics" aria-label="Ключевые показатели профиля">
+            <div class="metric-card">
+              <strong>3 года</strong>
+              <span>коммерческого QA в банке</span>
+            </div>
+            <div class="metric-card">
+              <strong>Web · iOS · Android</strong>
+              <span>+ Postman API и логи</span>
+            </div>
+            <div class="metric-card">
+              <strong>7 сертификатов</strong>
+              <span>QA, Automation, Scrum, UI/UX</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#artifacts" class="btn btn-primary">Открыть QA-лабораторию</a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download="Резюме — Садаф Рахмонкулова (Middle QA Engineer).pdf">Скачать резюме (PDF)</a>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE TEST SUITE RUNNER -->
+        <aside class="runner-panel" aria-label="Интерактивный запуск проверки компетенций">
+          <div class="runner-header">
+            <div class="runner-title-wrap">
+              <span class="runner-kicker">QA CONTROL CENTER</span>
+              <h2 class="runner-heading">Smoke Check компетенций</h2>
+            </div>
+            <div class="runner-controls">
+              <button type="button" id="run-smoke-btn" class="btn btn-emerald btn-sm">
+                <span aria-hidden="true">▶</span> Запустить Smoke Check
+              </button>
+              <button type="button" id="pause-smoke-btn" class="btn btn-ghost btn-sm" hidden>
+                Пауза
+              </button>
+            </div>
+          </div>
+
+          <div class="runner-summary" id="runner-summary">
+            <span class="pill pill-passed" id="runner-badge">ГОТОВО · 4 СЬЮТА</span>
+            <span class="runner-meta" id="runner-meta">Нажмите запуск или выберите домен ниже для фильтрации опыта</span>
+          </div>
+
+          <ul class="suite-list" id="suite-list"></ul>
+
+          <div class="runner-log" id="runner-log" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CASE DOMAINS -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 // Карьера и задачи</span>
+            <h2>Коммерческий опыт и направления QA</h2>
+          </div>
+          <div class="domain-filters" role="group" aria-label="Фильтр задач по направлению">
+            <button type="button" class="filter-chip" data-domain="all" aria-pressed="true">Все направления</button>
+            <button type="button" class="filter-chip" data-domain="web-mobile" aria-pressed="false">Web &amp; Mobile</button>
+            <button type="button" class="filter-chip" data-domain="api-logs" aria-pressed="false">API &amp; Логи</button>
+            <button type="button" class="filter-chip" data-domain="docs-scrum" aria-pressed="false">Jira &amp; Scrum</button>
+            <button type="button" class="filter-chip" data-domain="automation" aria-pressed="false">Java / Selenium</button>
+          </div>
+        </div>
+
+        <div id="active-filter-banner" class="active-filter-banner" hidden>
+          <span id="active-filter-text"></span>
+          <button type="button" id="clear-filter-btn" class="btn btn-ghost btn-xs">Сбросить фильтр</button>
+        </div>
+
+        <div class="cases-grid" id="experience-grid"></div>
+
+        <div class="additional-exp-wrap">
+          <h3 class="sub-heading">Преподавание и общественная деятельность</h3>
+          <div class="timeline-grid" id="other-experience-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SKILL MATRIX -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 // Инженерная матрица</span>
+            <h2>Навыки и связь с практикой</h2>
+          </div>
+          <p class="section-note">Нажмите на любой навык, чтобы отфильтровать соответствующие кейсы опыта выше.</p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE QA ARTIFACTS INSPECTOR -->
+    <section id="artifacts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 // Интерактивная QA-лаборатория</span>
+            <h2>Рабочие артефакты и проверка API / UI</h2>
+          </div>
+          <p class="section-note">Учебно-демонстрационные образцы на базе моего стека, без коммерческих данных банка.</p>
+        </div>
+
+        <div class="inspector-shell">
+          <div class="inspector-tablist" role="tablist" aria-label="Инспектор QA-артефактов">
+            <button type="button" role="tab" id="tab-checklist" aria-selected="true" tabindex="0">Чек-лист релиза</button>
+            <button type="button" role="tab" id="tab-bugreport" aria-selected="false" tabindex="-1">Баг-репорт (Jira)</button>
+            <button type="button" role="tab" id="tab-postman" aria-selected="false" tabindex="-1">Postman API</button>
+            <button type="button" role="tab" id="tab-selenium" aria-selected="false" tabindex="-1">Автотест (Java + Selenium)</button>
+          </div>
+
+          <div class="inspector-panels">
+            <!-- Panel 1: Checklist -->
+            <div role="tabpanel" id="panel-checklist" aria-labelledby="tab-checklist" tabindex="0">
+              <div class="panel-surface">
+                <div class="panel-top">
+                  <div>
+                    <span class="pill pill-indigo">SMOKE CHECKLIST</span>
+                    <h3>Чек-лист пререлизной проверки заявки «Онлайн-кредит»</h3>
+                  </div>
+                  <div class="checklist-stats">
+                    <span class="pill pill-passed" id="checklist-counter">4 / 6 PASSED</span>
+                    <button type="button" id="reset-checklist-btn" class="btn btn-ghost btn-xs">Сбросить</button>
+                  </div>
+                </div>
+                <p class="panel-desc">Отмечайте пункты ниже, чтобы увидеть расчёт готовности сборки к релизу.</p>
+                <div class="progress-bar-wrap" aria-hidden="true">
+                  <div class="progress-bar-fill" id="checklist-progress-bar"></div>
+                </div>
+                <ul class="checklist-ul" id="checklist-list"></ul>
+              </div>
+            </div>
+
+            <!-- Panel 2: Jira Bug Report -->
+            <div role="tabpanel" id="panel-bugreport" aria-labelledby="tab-bugreport" hidden="until-found">
+              <div class="panel-surface">
+                <div class="panel-top">
+                  <div class="bug-badges">
+                    <span class="pill pill-bug">BUG-104</span>
+                    <span class="pill pill-warn">Severity: Major</span>
+                    <span class="pill pill-indigo">Priority: High</span>
+                  </div>
+                  <button type="button" id="copy-bug-btn" class="btn btn-outline btn-xs">Копировать шаблон</button>
+                </div>
+                <h3>[Android / WebView] Блокировка кнопки отправки после сетевой ошибки скоринга</h3>
+                <div class="bug-grid">
+                  <div class="bug-box">
+                    <h4>Шаги воспроизведения</h4>
+                    <ol>
+                      <li>Открыть экран заявки «Онлайн-кредит» и заполнить обязательные поля.</li>
+                      <li>Отключить сетевое соединение перед отправкой анкеты.</li>
+                      <li>Нажать «Отправить», получить сообщение об ошибке и восстановить интернет.</li>
+                    </ol>
+                  </div>
+                  <div class="bug-box bug-box--actual">
+                    <h4>Фактический результат</h4>
+                    <p>Баннер ошибки закрывается, но кнопка отправки остаётся в состоянии <code>disabled</code>. Пользователь вынужден перезапускать форму.</p>
+                  </div>
+                  <div class="bug-box bug-box--expected">
+                    <h4>Ожидаемый результат</h4>
+                    <p>После завершения запроса с ошибкой флаг загрузки сбрасывается, кнопка отправки разблокируется, введённые данные сохраняются.</p>
+                  </div>
+                </div>
+                <pre class="code-view"><code>[Mobile LogCat · 14:22:09.418] E/CreditClient: POST /api/v1/credit/scoring-check failed (UnknownHostException)
+[Mobile LogCat · 14:22:09.421] W/SubmitBtnState: isSubmitting remained true after catch block; resetState() skipped</code></pre>
+              </div>
+            </div>
+
+            <!-- Panel 3: Postman API Simulator -->
+            <div role="tabpanel" id="panel-postman" aria-labelledby="tab-postman" hidden="until-found">
+              <div class="panel-surface">
+                <div class="panel-top">
+                  <div>
+                    <span class="pill pill-warn">POSTMAN · REST API</span>
+                    <h3>Проверка эндпоинта кредитного скоринга (симулятор ответов)</h3>
+                  </div>
+                  <div class="api-scenario-controls" role="group" aria-label="Сценарии ответа API">
+                    <button type="button" class="btn btn-outline btn-xs api-btn" data-code="200" aria-pressed="true">200 OK</button>
+                    <button type="button" class="btn btn-outline btn-xs api-btn" data-code="422" aria-pressed="false">422 Validation</button>
+                    <button type="button" class="btn btn-outline btn-xs api-btn" data-code="504" aria-pressed="false">504 Timeout</button>
+                  </div>
+                </div>
+                <div class="api-status-strip">
+                  <span class="pill pill-passed" id="api-status-pill">200 OK · Скоринг подтверждён</span>
+                  <span class="api-time" id="api-time">Время ответа: 184 ms</span>
+                </div>
+                <div class="api-split">
+                  <div>
+                    <h4 class="code-label">Request</h4>
+                    <pre class="code-view" id="api-request-pre"></pre>
+                  </div>
+                  <div>
+                    <h4 class="code-label">Response</h4>
+                    <pre class="code-view" id="api-response-pre"></pre>
+                  </div>
+                </div>
+                <ul class="api-assertions" id="api-assertions"></ul>
+              </div>
+            </div>
+
+            <!-- Panel 4: Java + Selenium + TestNG -->
+            <div role="tabpanel" id="panel-selenium" aria-labelledby="tab-selenium" hidden="until-found">
+              <div class="panel-surface">
+                <div class="panel-top">
+                  <div>
+                    <span class="pill pill-indigo">JAVA · SELENIUM · TESTNG</span>
+                    <h3>Базовый UI-автотест проверки обязательных полей</h3>
+                  </div>
+                  <button type="button" id="copy-selenium-btn" class="btn btn-outline btn-xs">Копировать код</button>
+                </div>
+                <p class="panel-desc">Пример учебного автотеста с явным ожиданием <code>WebDriverWait</code>, локаторами XPath/CSS и проверкой через <code>TestNG Assert</code>.</p>
+                <pre class="code-view"><code id="selenium-code"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 // Обучение и развитие</span>
+            <h2>Сертификаты и профильные курсы</h2>
+          </div>
+          <div class="domain-filters" role="group" aria-label="Фильтр сертификатов">
+            <button type="button" class="cert-filter-chip" data-cat="all" aria-pressed="true">Все (7)</button>
+            <button type="button" class="cert-filter-chip" data-cat="qa" aria-pressed="false">QA и Автоматизация</button>
+            <button type="button" class="cert-filter-chip" data-cat="process" aria-pressed="false">Scrum и UI/UX</button>
+            <button type="button" class="cert-filter-chip" data-cat="lang" aria-pressed="false">Языки и ИТ</button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES & CONTACTS -->
+    <section id="contacts" class="section section-alt">
+      <div class="container contacts-layout">
+        <div class="langs-card">
+          <span class="section-kicker">05 // Языки</span>
+          <h2>Языковая подготовка</h2>
+          <ul class="langs-list">
+            <li>
+              <div class="lang-head"><strong>Таджикский</strong><span>Родной</span></div>
+              <div class="lang-meter" aria-hidden="true"><span style="width: 100%"></span></div>
+            </li>
+            <li>
+              <div class="lang-head"><strong>Русский</strong><span>Продвинутый (рабочий)</span></div>
+              <div class="lang-meter" aria-hidden="true"><span style="width: 92%"></span></div>
+            </li>
+            <li>
+              <div class="lang-head"><strong>Английский</strong><span>Intermediate (B1)</span></div>
+              <div class="lang-meter" aria-hidden="true"><span style="width: 65%"></span></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <span class="section-kicker">06 // Связаться</span>
+          <h2>Открыта к предложениям</h2>
+          <p class="contact-sub">Локация: Бустон / Худжанд, Таджикистан. Буду рада обсудить задачи и команду.</p>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:rahmonqulovasadaf5@gmail.com" class="contact-value">rahmonqulovasadaf5@gmail.com</a>
+              </div>
+              <button type="button" id="copy-email-btn" class="btn btn-outline btn-xs">Копировать</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/sadaf-rahmonqulova" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/sadaf-rahmonqulova</a>
+              </div>
+              <a href="https://www.linkedin.com/in/sadaf-rahmonqulova" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">Открыть профиль</a>
+            </div>
+          </div>
+
+          <div class="contact-footer-cta">
+            <a href="assets/resume.pdf" class="btn btn-primary" download="Резюме — Садаф Рахмонкулова (Middle QA Engineer).pdf">Скачать резюме в PDF (на русском)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Садаф Рахмонкулова · Middle QA Engineer · QA Control Center</p>
+      <p>Бустон / Худжанд · <a href="mailto:rahmonqulovasadaf5@gmail.com">rahmonqulovasadaf5@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL DIALOG -->
+  <dialog id="case-dialog" closedby="any" aria-labelledby="case-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <div>
+          <span class="pill pill-indigo" id="dialog-company"></span>
+          <h1 id="case-dialog-title"></h1>
+        </div>
+        <button type="button" id="dialog-close-btn" class="icon-btn" aria-label="Закрыть окно">✕</button>
+      </div>
+      <div class="dialog-body">
+        <h2>Контекст продукта</h2>
+        <p id="dialog-context"></p>
+        <h2>Подход к тестированию</h2>
+        <ul id="dialog-approach"></ul>
+        <h2>Инструменты и типы проверок</h2>
+        <div class="dialog-tags" id="dialog-tags"></div>
+      </div>
+      <form method="dialog" class="dialog-foot">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Закрыть</button>
+      </form>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
